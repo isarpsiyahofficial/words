@@ -12,37 +12,11 @@
         "locale": "ru-RU",
         "main_category": "Кулинария",
         "sub_category": "Домашние блюда",
-        "word": "Блины",
+        "word": "Кныш",
         "forbidden_words": [
-          "тонкие",
-          "румяные",
-          "переворачивать"
-        ]
-      },
-      {
-        "game_type": "tabu",
-        "language": "Русский",
-        "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Домашние блюда",
-        "word": "Сырники",
-        "forbidden_words": [
-          "творог",
-          "сметана",
-          "завтрак"
-        ]
-      },
-      {
-        "game_type": "tabu",
-        "language": "Русский",
-        "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Домашние блюда",
-        "word": "Вареники",
-        "forbidden_words": [
+          "тесто",
           "начинка",
-          "отваривать",
-          "лепить"
+          "печёный"
         ]
       },
       {
@@ -51,11 +25,37 @@
         "locale": "ru-RU",
         "main_category": "Кулинария",
         "sub_category": "Домашние блюда",
-        "word": "Пельмени",
+        "word": "Драчена",
         "forbidden_words": [
-          "фарш",
-          "кипяток",
-          "тесто"
+          "яичная",
+          "запеканка",
+          "духовка"
+        ]
+      },
+      {
+        "game_type": "tabu",
+        "language": "Русский",
+        "locale": "ru-RU",
+        "main_category": "Кулинария",
+        "sub_category": "Домашние блюда",
+        "word": "Репник",
+        "forbidden_words": [
+          "каша",
+          "старинный",
+          "горшок"
+        ]
+      },
+      {
+        "game_type": "tabu",
+        "language": "Русский",
+        "locale": "ru-RU",
+        "main_category": "Кулинария",
+        "sub_category": "Домашние блюда",
+        "word": "Калдуны",
+        "forbidden_words": [
+          "картофель",
+          "оболочка",
+          "начинка"
         ]
       },
       {
@@ -77,11 +77,11 @@
         "locale": "ru-RU",
         "main_category": "Кулинария",
         "sub_category": "Домашние блюда",
-        "word": "Кисель",
+        "word": "Капустник",
         "forbidden_words": [
-          "ягоды",
-          "густой",
-          "напиток"
+          "пирог",
+          "постный",
+          "дрожжевой"
         ]
       },
       {
@@ -90,37 +90,11 @@
         "locale": "ru-RU",
         "main_category": "Кулинария",
         "sub_category": "Домашние блюда",
-        "word": "Компот",
+        "word": "Пампушки",
         "forbidden_words": [
-          "сухофрукты",
-          "кастрюля",
-          "сладкий"
-        ]
-      },
-      {
-        "game_type": "tabu",
-        "language": "Русский",
-        "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Домашние блюда",
-        "word": "Оладьи",
-        "forbidden_words": [
-          "кефир",
           "пышные",
-          "сковорода"
-        ]
-      },
-      {
-        "game_type": "tabu",
-        "language": "Русский",
-        "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Домашние блюда",
-        "word": "Ватрушка",
-        "forbidden_words": [
-          "творог",
           "выпечка",
-          "круглая"
+          "чесночный"
         ]
       },
       {
@@ -129,11 +103,37 @@
         "locale": "ru-RU",
         "main_category": "Кулинария",
         "sub_category": "Домашние блюда",
-        "word": "Пряник",
+        "word": "Сочиво",
         "forbidden_words": [
+          "зёрна",
           "мёд",
-          "глазурь",
-          "сладость"
+          "рождественский"
+        ]
+      },
+      {
+        "game_type": "tabu",
+        "language": "Русский",
+        "locale": "ru-RU",
+        "main_category": "Кулинария",
+        "sub_category": "Домашние блюда",
+        "word": "Гречаники",
+        "forbidden_words": [
+          "фарш",
+          "крупа",
+          "обжаривать"
+        ]
+      },
+      {
+        "game_type": "tabu",
+        "language": "Русский",
+        "locale": "ru-RU",
+        "main_category": "Кулинария",
+        "sub_category": "Домашние блюда",
+        "word": "Сайка",
+        "forbidden_words": [
+          "пекарня",
+          "батон",
+          "дрожжевой"
         ]
       },
       {
@@ -155,50 +155,50 @@
         "locale": "ru-RU",
         "main_category": "Кулинария",
         "sub_category": "Домашние блюда",
-        "word": "Окрошка",
+        "word": "Гурьевская каша",
         "forbidden_words": [
-          "холодный",
-          "овощи",
-          "лето"
+          "манная",
+          "пенки",
+          "орехи"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Домашние блюда",
-        "word": "Рассольник",
+        "main_category": "Город",
+        "sub_category": "Архитектурные элементы",
+        "word": "Пинакль",
         "forbidden_words": [
-          "огурец",
-          "суп",
-          "перловка"
+          "шпиль",
+          "готический",
+          "навершие"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Домашние блюда",
-        "word": "Щи",
+        "main_category": "Город",
+        "sub_category": "Архитектурные элементы",
+        "word": "Руст",
         "forbidden_words": [
-          "капуста",
-          "суп",
-          "кастрюля"
+          "кладка",
+          "фасад",
+          "рельеф"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Домашние блюда",
-        "word": "Борщ",
+        "main_category": "Творчество",
+        "sub_category": "Столярные инструменты",
+        "word": "Клупп",
         "forbidden_words": [
-          "свёкла",
-          "сметана",
-          "суп"
+          "резьба",
+          "трубный",
+          "плашка"
         ]
       },
       {
@@ -218,273 +218,273 @@
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Кухонная утварь",
-        "word": "Чайник",
+        "main_category": "Творчество",
+        "sub_category": "Столярные инструменты",
+        "word": "Клепальник",
         "forbidden_words": [
-          "кипяток",
-          "носик",
-          "плита"
+          "скрепление",
+          "металл",
+          "рычаг"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Кухонная утварь",
-        "word": "Дуршлаг",
+        "main_category": "Творчество",
+        "sub_category": "Столярные инструменты",
+        "word": "Шпунтубель",
         "forbidden_words": [
-          "макароны",
-          "отверстия",
-          "вода"
+          "паз",
+          "древесина",
+          "рубанок"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Кухонная утварь",
-        "word": "Половник",
+        "main_category": "Творчество",
+        "sub_category": "Столярные инструменты",
+        "word": "Галтель",
         "forbidden_words": [
-          "суп",
-          "разливать",
-          "глубокий"
+          "профиль",
+          "закругление",
+          "стык"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Кухонная утварь",
-        "word": "Скалка",
+        "main_category": "Творчество",
+        "sub_category": "Столярные инструменты",
+        "word": "Фаскосниматель",
         "forbidden_words": [
-          "раскатывать",
-          "тесто",
-          "деревянная"
+          "кромка",
+          "угол",
+          "обработка"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Кухонная утварь",
-        "word": "Венчик",
+        "main_category": "Творчество",
+        "sub_category": "Столярные инструменты",
+        "word": "Патрон цанговый",
         "forbidden_words": [
-          "взбивать",
-          "яйца",
-          "проволока"
+          "зажим",
+          "хвостовик",
+          "сверло"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Кухонная утварь",
-        "word": "Прихватка",
+        "main_category": "Творчество",
+        "sub_category": "Текстиль и рукоделие",
+        "word": "Клоке",
         "forbidden_words": [
-          "горячее",
-          "ткань",
-          "духовка"
+          "рельефный",
+          "пузырчатый",
+          "ткань"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Кухонная утварь",
-        "word": "Сито",
+        "main_category": "Творчество",
+        "sub_category": "Текстиль и рукоделие",
+        "word": "Кашкорсе",
         "forbidden_words": [
-          "просеивать",
-          "мука",
-          "сетка"
+          "трикотаж",
+          "рубчик",
+          "эластичный"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Кухонная утварь",
-        "word": "Тёрка",
+        "main_category": "Творчество",
+        "sub_category": "Текстиль и рукоделие",
+        "word": "Муар",
         "forbidden_words": [
-          "морковь",
-          "измельчать",
-          "металл"
+          "перелив",
+          "волнистый",
+          "рисунок"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Кухонная утварь",
-        "word": "Разделочная доска",
+        "main_category": "Творчество",
+        "sub_category": "Текстиль и рукоделие",
+        "word": "Крепдешин",
         "forbidden_words": [
-          "нарезка",
-          "овощи",
-          "поверхность"
+          "шёлк",
+          "зернистый",
+          "платье"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Кухонная утварь",
-        "word": "Фартук",
+        "main_category": "Творчество",
+        "sub_category": "Текстиль и рукоделие",
+        "word": "Шенилл",
         "forbidden_words": [
-          "готовить",
-          "ткань",
-          "пятна"
+          "ворсистый",
+          "мебельный",
+          "нить"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Кухонная утварь",
-        "word": "Термос",
+        "main_category": "Творчество",
+        "sub_category": "Текстиль и рукоделие",
+        "word": "Перкаль",
         "forbidden_words": [
-          "напиток",
-          "сохранять",
-          "тепло"
+          "хлопок",
+          "плотный",
+          "постельный"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Кухонная утварь",
-        "word": "Сахарница",
+        "main_category": "Творчество",
+        "sub_category": "Текстиль и рукоделие",
+        "word": "Купро",
         "forbidden_words": [
-          "чай",
-          "ложечка",
-          "стол"
+          "волокно",
+          "гладкий",
+          "искусственный"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Кухонная утварь",
-        "word": "Хлебница",
+        "main_category": "Творчество",
+        "sub_category": "Текстиль и рукоделие",
+        "word": "Драп",
         "forbidden_words": [
-          "буханка",
-          "хранить",
-          "кухня"
+          "пальто",
+          "плотный",
+          "сукно"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Кухонная утварь",
-        "word": "Солонка",
+        "main_category": "Творчество",
+        "sub_category": "Текстиль и рукоделие",
+        "word": "Пике",
         "forbidden_words": [
-          "приправа",
-          "отверстия",
-          "стол"
+          "рубчик",
+          "хлопковый",
+          "вафельный"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Кухонная утварь",
-        "word": "Мерный стакан",
+        "main_category": "Творчество",
+        "sub_category": "Текстиль и рукоделие",
+        "word": "Твид",
         "forbidden_words": [
-          "миллилитры",
-          "прозрачный",
-          "кухня"
+          "шерстяной",
+          "фактурный",
+          "пиджак"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Кулинария",
-        "sub_category": "Кухонная утварь",
-        "word": "Соковыжималка",
+        "main_category": "Творчество",
+        "sub_category": "Текстиль и рукоделие",
+        "word": "Кашемир",
         "forbidden_words": [
-          "фрукты",
-          "напиток",
-          "отжимать"
+          "козий",
+          "пух",
+          "пряжа"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Дом",
-        "sub_category": "Уборка",
-        "word": "Пылесос",
+        "main_category": "Учёба",
+        "sub_category": "Измерительные приборы",
+        "word": "Ареометр",
         "forbidden_words": [
-          "ковёр",
-          "насадка",
-          "шланг"
+          "плотность",
+          "жидкость",
+          "шкала"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Дом",
-        "sub_category": "Уборка",
-        "word": "Швабра",
+        "main_category": "Учёба",
+        "sub_category": "Измерительные приборы",
+        "word": "Катарометр",
         "forbidden_words": [
-          "пол",
-          "мыть",
-          "ручка"
+          "газ",
+          "теплопроводность",
+          "анализатор"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Дом",
-        "sub_category": "Уборка",
-        "word": "Совок",
+        "main_category": "Учёба",
+        "sub_category": "Измерительные приборы",
+        "word": "Фотоколориметр",
         "forbidden_words": [
-          "мусор",
-          "веник",
-          "собирать"
+          "оптический",
+          "образец",
+          "интенсивность"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Дом",
-        "sub_category": "Уборка",
-        "word": "Губка",
+        "main_category": "Учёба",
+        "sub_category": "Измерительные приборы",
+        "word": "Омметр",
         "forbidden_words": [
-          "посуда",
-          "пена",
-          "мыть"
+          "сопротивление",
+          "электрический",
+          "измерение"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Дом",
-        "sub_category": "Уборка",
-        "word": "Тряпка",
+        "main_category": "Учёба",
+        "sub_category": "Измерительные приборы",
+        "word": "Альтиметр",
         "forbidden_words": [
-          "протирать",
-          "влажная",
-          "поверхность"
+          "высота",
+          "барометрический",
+          "давление"
         ]
       },
       {
@@ -504,13 +504,13 @@
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Дом",
-        "sub_category": "Уборка",
-        "word": "Ведро",
+        "main_category": "Природа",
+        "sub_category": "Формы рельефа",
+        "word": "Куэста",
         "forbidden_words": [
-          "вода",
-          "ручка",
-          "уборка"
+          "склон",
+          "уступ",
+          "пласт"
         ]
       },
       {
@@ -543,39 +543,39 @@
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Дом",
-        "sub_category": "Уборка",
-        "word": "Гладильная доска",
+        "main_category": "Природа",
+        "sub_category": "Формы рельефа",
+        "word": "Фирновое поле",
         "forbidden_words": [
-          "утюг",
-          "складная",
-          "бельё"
+          "ледник",
+          "зернистый",
+          "накопление"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Дом",
-        "sub_category": "Уборка",
-        "word": "Корзина для белья",
+        "main_category": "Природа",
+        "sub_category": "Формы рельефа",
+        "word": "Провал",
         "forbidden_words": [
-          "одежда",
-          "складывать",
-          "ванная"
+          "карст",
+          "воронка",
+          "грунт"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Дом",
-        "sub_category": "Уборка",
-        "word": "Пульверизатор",
+        "main_category": "Творчество",
+        "sub_category": "Музыкальные инструменты",
+        "word": "Маримба",
         "forbidden_words": [
-          "распылять",
-          "капли",
-          "бутылка"
+          "деревянные",
+          "клавиши",
+          "палочки"
         ]
       },
       {
@@ -647,26 +647,26 @@
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Дом",
-        "sub_category": "Мебель и уют",
-        "word": "Табурет",
+        "main_category": "Творчество",
+        "sub_category": "Музыкальные инструменты",
+        "word": "Бандонеон",
         "forbidden_words": [
-          "сиденье",
-          "ножки",
-          "кухня"
+          "меха",
+          "танго",
+          "кнопки"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Дом",
-        "sub_category": "Мебель и уют",
-        "word": "Зеркало",
+        "main_category": "Творчество",
+        "sub_category": "Музыкальные инструменты",
+        "word": "Шарманка",
         "forbidden_words": [
-          "отражение",
-          "смотреться",
-          "стекло"
+          "ручка",
+          "цилиндр",
+          "мелодия"
         ]
       },
       {
@@ -699,52 +699,52 @@
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Дом",
-        "sub_category": "Мебель и уют",
-        "word": "Абажур",
+        "main_category": "Творчество",
+        "sub_category": "Музыкальные инструменты",
+        "word": "Виола да гамба",
         "forbidden_words": [
-          "лампа",
-          "свет",
-          "ткань"
+          "смычок",
+          "старинный",
+          "колено"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Дом",
-        "sub_category": "Мебель и уют",
-        "word": "Плед",
+        "main_category": "Творчество",
+        "sub_category": "Музыкальные инструменты",
+        "word": "Туба",
         "forbidden_words": [
-          "укрываться",
-          "диван",
-          "мягкий"
+          "духовой",
+          "мундштук",
+          "басовый"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Дом",
-        "sub_category": "Мебель и уют",
-        "word": "Вешалка",
+        "main_category": "Творчество",
+        "sub_category": "Музыкальные инструменты",
+        "word": "Вибрафон",
         "forbidden_words": [
-          "стойка",
-          "крючок",
-          "шкаф"
+          "пластины",
+          "резонатор",
+          "моторчики"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Учёба",
-        "sub_category": "Школьные принадлежности",
-        "word": "Тетрадь",
+        "main_category": "Творчество",
+        "sub_category": "Музыкальные инструменты",
+        "word": "Панфлейта",
         "forbidden_words": [
-          "страницы",
-          "клетка",
-          "писать"
+          "трубочки",
+          "дыхание",
+          "ряд"
         ]
       },
       {
@@ -764,39 +764,39 @@
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Учёба",
-        "sub_category": "Школьные принадлежности",
-        "word": "Ластик",
+        "main_category": "Творчество",
+        "sub_category": "Музыкальные инструменты",
+        "word": "Диджериду",
         "forbidden_words": [
-          "карандаш",
-          "стирать",
-          "ошибка"
+          "Австралия",
+          "гул",
+          "дыхание"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Учёба",
-        "sub_category": "Школьные принадлежности",
-        "word": "Линейка",
+        "main_category": "Творчество",
+        "sub_category": "Музыкальные инструменты",
+        "word": "Джембе",
         "forbidden_words": [
-          "измерять",
-          "сантиметр",
-          "прямая"
+          "мембрана",
+          "ударный",
+          "ладони"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Учёба",
-        "sub_category": "Школьные принадлежности",
-        "word": "Пенал",
+        "main_category": "Творчество",
+        "sub_category": "Музыкальные инструменты",
+        "word": "Кахон",
         "forbidden_words": [
-          "ручки",
-          "молния",
-          "школьный"
+          "короб",
+          "ударный",
+          "сидеть"
         ]
       },
       {
@@ -816,39 +816,39 @@
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Учёба",
-        "sub_category": "Школьные принадлежности",
-        "word": "Закладка",
+        "main_category": "Творчество",
+        "sub_category": "Музыкальные инструменты",
+        "word": "Цитра",
         "forbidden_words": [
-          "страница",
-          "книга",
-          "место"
+          "струны",
+          "щипковый",
+          "корпус"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Учёба",
-        "sub_category": "Школьные принадлежности",
-        "word": "Циркуль",
+        "main_category": "Творчество",
+        "sub_category": "Музыкальные инструменты",
+        "word": "Теорб",
         "forbidden_words": [
-          "окружность",
-          "чертить",
-          "игла"
+          "лютня",
+          "басовый",
+          "гриф"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Учёба",
-        "sub_category": "Школьные принадлежности",
-        "word": "Транспортир",
+        "main_category": "Творчество",
+        "sub_category": "Флористика",
+        "word": "Кензан",
         "forbidden_words": [
-          "угол",
-          "градусы",
-          "черчение"
+          "иглы",
+          "флористика",
+          "композиция"
         ]
       },
       {
@@ -868,26 +868,26 @@
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Учёба",
-        "sub_category": "Школьные принадлежности",
-        "word": "Глобус",
+        "main_category": "Творчество",
+        "sub_category": "Флористика",
+        "word": "Кокедама",
         "forbidden_words": [
-          "Земля",
-          "вращать",
-          "страны"
+          "мох",
+          "шар",
+          "корни"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Учёба",
-        "sub_category": "Школьные принадлежности",
-        "word": "Атлас",
+        "main_category": "Природа",
+        "sub_category": "Растения",
+        "word": "Карагана",
         "forbidden_words": [
-          "карты",
-          "география",
-          "страницы"
+          "жёлтые",
+          "кустарник",
+          "бобовые"
         ]
       },
       {
@@ -946,13 +946,13 @@
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Учёба",
-        "sub_category": "Занятия",
-        "word": "Расписание",
+        "main_category": "Природа",
+        "sub_category": "Растения",
+        "word": "Тамариск",
         "forbidden_words": [
-          "дни",
-          "занятия",
-          "таблица"
+          "розоватый",
+          "ветви",
+          "солончак"
         ]
       },
       {
@@ -972,13 +972,13 @@
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Учёба",
-        "sub_category": "Занятия",
-        "word": "Библиотека",
+        "main_category": "Природа",
+        "sub_category": "Растения",
+        "word": "Бирючина",
         "forbidden_words": [
-          "книги",
-          "зал",
-          "выдача"
+          "живая",
+          "изгородь",
+          "стрижка"
         ]
       },
       {
@@ -1076,13 +1076,13 @@
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Город",
-        "sub_category": "Места",
-        "word": "Пешеходный переход",
+        "main_category": "Природа",
+        "sub_category": "Растения",
+        "word": "Сарсапарель",
         "forbidden_words": [
-          "полосы",
-          "дорога",
-          "тротуар"
+          "лиана",
+          "корневище",
+          "тропический"
         ]
       },
       {
@@ -1102,13 +1102,13 @@
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Город",
-        "sub_category": "Места",
-        "word": "Вокзал",
+        "main_category": "Природа",
+        "sub_category": "Растения",
+        "word": "Падуб",
         "forbidden_words": [
-          "поезд",
-          "платформа",
-          "пассажиры"
+          "вечнозелёный",
+          "блестящие",
+          "лист"
         ]
       },
       {
@@ -1180,26 +1180,26 @@
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Город",
-        "sub_category": "Общественные места",
-        "word": "Фонтан",
+        "main_category": "Животные",
+        "sub_category": "Млекопитающие и птицы",
+        "word": "Кулан",
         "forbidden_words": [
-          "струи",
-          "насос",
-          "площадь"
+          "копытный",
+          "табун",
+          "степь"
         ]
       },
       {
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Город",
-        "sub_category": "Общественные места",
-        "word": "Скамейка",
+        "main_category": "Животные",
+        "sub_category": "Млекопитающие и птицы",
+        "word": "Окапи",
         "forbidden_words": [
-          "сидеть",
-          "парк",
-          "спинка"
+          "полосатые",
+          "копыта",
+          "Конго"
         ]
       },
       {
@@ -1232,13 +1232,13 @@
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Город",
-        "sub_category": "Общественные места",
-        "word": "Эскалатор",
+        "main_category": "Животные",
+        "sub_category": "Млекопитающие и птицы",
+        "word": "Тенрек",
         "forbidden_words": [
-          "ступени",
-          "движение",
-          "универмаг"
+          "иглы",
+          "Мадагаскар",
+          "насекомоядный"
         ]
       },
       {
@@ -1310,13 +1310,13 @@
         "game_type": "tabu",
         "language": "Русский",
         "locale": "ru-RU",
-        "main_category": "Природа",
-        "sub_category": "Деревья и растения",
-        "word": "Берёза",
+        "main_category": "Животные",
+        "sub_category": "Млекопитающие и птицы",
+        "word": "Лори",
         "forbidden_words": [
-          "кора",
-          "роща",
-          "листья"
+          "примат",
+          "ночной",
+          "хватательный"
         ]
       },
       {
